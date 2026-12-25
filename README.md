@@ -1,8 +1,8 @@
 # Street data
 
-Walkable streets for ten Indian city areas, cut into map squares that a phone can download and use offline.
+Walkable streets for eleven Indian city areas, cut into map squares that a phone can download and use offline.
 
-Areas: Ahmedabad, Bengaluru, Bhopal, Chennai, Delhi, Hyderabad, Kolkata, Lonavala and Karjat, Mumbai, Pune.
+Areas: Ahmedabad, Bengaluru, Bhopal, Chennai, Delhi, Hyderabad, Kolkata, Lonavala and Karjat, Mumbai, Nagpur, Pune.
 
 Each square is 0.1 degrees wide (about 11 km). `190_728.bin.gz` starts at 19.0 north, 72.8 east.
 
